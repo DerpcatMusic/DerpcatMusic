@@ -1,4 +1,9 @@
-<a href="https://matari-audio.com"><img src="assets/banner.svg" alt="Derpcat. Audio plugins and free tools, written in Rust." width="100%"></a>
+<a href="https://matari-audio.com">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+    <img src="assets/banner.svg" alt="Derpcat. Audio plugins and free tools, written in Rust." width="100%">
+  </picture>
+</a>
 
 I'm Daniel. I make music as [Derpcat](https://derpcatmusic.com), and I write the plugins at [Matari Audio](https://matari-audio.com). Most of what I build is free and open source.
 
@@ -11,13 +16,25 @@ I'm Daniel. I make music as [Derpcat](https://derpcatmusic.com), and I write the
   Donations pay for the time I spend on the free tools.
 </p>
 
-### More free things
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/sec-tools-light.svg">
+  <img src="assets/sec-tools.svg" alt="Free tools" width="100%">
+</picture>
 
 | | |
 | :-- | :-- |
-| <a href="https://github.com/Matari-Audio/relay"><img src="assets/relay.webp" alt="RELAY plugin sharing a room"></a><br>**[RELAY](https://github.com/Matari-Audio/relay)**: send your DAW's audio to another DAW or a browser. | <a href="https://matari-audio.com/korrekt"><img src="assets/korrekt.webp" alt="KORREKT plugin"></a><br>**[KORREKT](https://matari-audio.com/korrekt)**: fix lopsided waveforms and get headroom back. |
-| <a href="https://github.com/DerpcatMusic/OpenCam"><img src="assets/opencam.webp" alt="OpenCam desktop app"></a><br>**[OpenCam](https://github.com/DerpcatMusic/OpenCam)**: use your phone as a proper PC webcam. | <a href="https://github.com/DerpcatMusic/openbooks"><img src="assets/openbooks.webp" alt="OpenBooks home screen"></a><br>**[OpenBooks](https://github.com/DerpcatMusic/openbooks)**: bookkeeping and tax that stay on your computer. |
+| <a href="https://github.com/Matari-Audio/relay"><img src="assets/card-relay.svg" alt="RELAY: send your DAW's audio to another DAW or a browser, peer to peer" width="100%"></a> | <a href="https://matari-audio.com/korrekt"><img src="assets/card-korrekt.svg" alt="KORREKT: fix lopsided waveforms and get headroom back" width="100%"></a> |
+| <a href="https://github.com/DerpcatMusic/OpenCam"><img src="assets/card-opencam.svg" alt="OpenCam: use your phone as a proper PC webcam" width="100%"></a> | <a href="https://github.com/DerpcatMusic/openbooks"><img src="assets/card-openbooks.svg" alt="OpenBooks: bookkeeping and tax that stay on your computer" width="100%"></a> |
 
-**For Rust developers:** [moose](https://github.com/Matari-Audio/moose) builds CLAP, VST3, AU and AAX plugins from one codebase. [MORF](https://github.com/Matari-Audio/MORF) is the GPU interface engine behind my plugins.
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/sec-rust-light.svg">
+  <img src="assets/sec-rust.svg" alt="For Rust developers" width="100%">
+</picture>
 
-[Matari Audio](https://matari-audio.com) · [Discord](https://discord.gg/7hpCbGasQa) · [YouTube](https://www.youtube.com/@Derpcat) · [Music](https://open.spotify.com/artist/62gG39s906xZ5Z7N11K97P)
+| | |
+| :-- | :-- |
+| <a href="https://github.com/Matari-Audio/moose"><img src="assets/card-moose.svg" alt="moose: CLAP, VST3, AU, AAX and standalone plugins from one Rust codebase" width="100%"></a> | <a href="https://github.com/Matari-Audio/MORF"><img src="assets/card-morf.svg" alt="MORF: GPU interface engine and kits for audio plugins and desktop apps" width="100%"></a> |
+
+<p align="center">
+  <a href="https://matari-audio.com">Matari Audio</a> · <a href="https://discord.gg/7hpCbGasQa">Discord</a> · <a href="https://www.youtube.com/@Derpcat">YouTube</a> · <a href="https://open.spotify.com/artist/62gG39s906xZ5Z7N11K97P">Music</a>
+</p>
